@@ -16,6 +16,7 @@ Recent NAIT Digital Media and IT graduate specializing in Game Programming. I en
 
 ## Featured Projects
 
+
 ### 5:01 PM – Individual Game Development Project
 **Unity | C#**
 

@@ -1,5 +1,3 @@
-# gamedev-portfolio
-
 # Shivam Sharma
 ### Entry-Level Game Developer | Unity & C#
 

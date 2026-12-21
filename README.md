@@ -26,7 +26,7 @@ A first-person psychological horror and survival game independently conceived an
 - Interactive daytime office tasks.
 - In-game money systems.
 - Weapon shooting, ammunition and reloading systems.
-- Enemy AI with spawning, navigation and player tracking.
+- Developed enemy AI featuring dynamic spawning, player tracking, NavMesh navigation and attack behaviours.
 - Day/night cycle and interconnected gameplay systems.
 
 **Tools:** Unity, C#, GitHub, Trello

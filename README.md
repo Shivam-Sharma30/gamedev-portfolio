@@ -37,21 +37,21 @@ A first-person psychological horror and survival game independently conceived an
 
 ![Office Exterior](Screenshots/Office.png)
 
-![Office Interior](Screenshots/Office_interior.png)
+![Office Interior](Screenshots/Office_interior.webp)
 
 ### Office Tasks
 
 ![Task Highlight](Screenshots/Task_highlight.png)
 
-![Office Task Interaction](Screenshots/Office_task_interaction.png)
+![Office Task Interaction](Screenshots/Office_task_interaction.webp)
 
-![Task Completion](Screenshots/Office_task_interaction2.png)
+![Task Completion](Screenshots/Office_task_interaction2.webp)
 
 ### Weapon Shop
 
 ![Weapon Shop](Screenshots/Weapon_shop.png)
 
-![Weapon Shop Gameplay](Screenshots/Weapon_shop2.png)
+![Weapon Shop Gameplay](Screenshots/Weapon_shop2.webp)
 
 ### Nighttime Survival
 

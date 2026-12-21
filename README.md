@@ -28,6 +28,7 @@ A first-person psychological horror and survival game independently conceived an
 - Weapon shooting, ammunition and reloading systems.
 - Developed enemy AI featuring dynamic spawning, player tracking, NavMesh navigation and attack behaviours.
 - Day/night cycle and interconnected gameplay systems.
+**Assets:** The project uses third-party models, textures, audio and other assets sourced from online resources.
 
 **Tools:** Unity, C#, GitHub, Trello
 

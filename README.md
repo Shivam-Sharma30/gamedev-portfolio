@@ -31,6 +31,38 @@ A first-person psychological horror and survival game independently conceived an
 
 **Tools:** Unity, C#, GitHub, Trello
 
+## Screenshots
+
+### Office Environment
+
+![Office Exterior](Screenshots/Office.png)
+
+![Office Interior](Screenshots/Office_interior.png)
+
+### Office Tasks
+
+![Task Highlight](Screenshots/Task_highlight.png)
+
+![Office Task Interaction](Screenshots/Office_task_interaction.png)
+
+![Task Completion](Screenshots/Office_task_interaction2.png)
+
+### Weapon Shop
+
+![Weapon Shop](Screenshots/Weapon_shop.png)
+
+![Weapon Shop Gameplay](Screenshots/Weapon_shop2.png)
+
+### Nighttime Survival
+
+![Enemy Model](Screenshots/Enemy_model.png)
+
+![Enemy Approach](Screenshots/Enemy_approach.png)
+
+![Enemy Attack](Screenshots/Enemy_attack.png)
+
+![Enemy Encounter](Screenshots/Enemy_encounter.png)
+
 ### The Backup – Team Game Development Capstone
 **Unity | C# | Team of 8**
 

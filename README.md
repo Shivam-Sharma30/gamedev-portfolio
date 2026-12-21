@@ -1,9 +1,7 @@
 # Shivam Sharma
-### Entry-Level Game Developer | Unity & C#
+### Game Developer | Unity & C#
 
-Recent NAIT Digital Media and IT graduate specializing in Game Programming. Interested in gameplay programming, game mechanics, AI systems and interactive experiences.
-
-I enjoy developing game concepts and translating ideas into functional gameplay systems using Unity and C#.
+Recent NAIT Digital Media and IT graduate specializing in Game Programming. I enjoy developing game concepts and translating ideas into functional gameplay systems using Unity and C#.
 
 ---
 
@@ -11,7 +9,7 @@ I enjoy developing game concepts and translating ideas into functional gameplay 
 
 - **Programming:** C#, foundational SQL
 - **Game Development:** Unity, gameplay mechanics, enemy AI, physics, raycasting, NavMesh
-- **Game Design:** Gameplay loops, progression systems, narrative design, game mechanics
+- **Creative Development:** Original game concepts, narrative development, gameplay concepts and creative direction.
 - **Tools:** GitHub, Visual Studio Code, Trello
 
 ---
@@ -21,12 +19,12 @@ I enjoy developing game concepts and translating ideas into functional gameplay 
 ### 5:01 PM – Individual Game Development Project
 **Unity | C#**
 
-A first-person psychological horror and survival game independently conceived and designed, including its premise, narrative, artistic direction and gameplay loop.
+A first-person psychological horror and survival game independently conceived and designed.
 
 **Key Features**
 - Three-night survival progression.
-- Interactive daytime office tasks and randomized assignments.
-- In-game economy and weapon purchasing.
+- Interactive daytime office tasks.
+- In-game money systems.
 - Weapon shooting, ammunition and reloading systems.
 - Enemy AI with spawning, navigation and player tracking.
 - Day/night cycle and interconnected gameplay systems.
@@ -55,7 +53,7 @@ A collaborative game development project completed at NAIT for a client.
 
 **Northern Alberta Institute of Technology (NAIT)**  
 Diploma – Digital Media and IT, Game Programming  
-GPA: 3.59/4.0  
+GPA: 3.63/4.0  
 Dean's Honour Roll – 3 semesters
 
 ---

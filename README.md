@@ -4,7 +4,6 @@
 Recent NAIT Digital Media and IT graduate specializing in Game Programming. I enjoy developing game concepts and translating ideas into functional gameplay systems using Unity and C#.
 
 ---
-
 ## Technical Skills
 
 - **Programming:** C#, foundational SQL
@@ -13,7 +12,6 @@ Recent NAIT Digital Media and IT graduate specializing in Game Programming. I en
 - **Tools:** GitHub, Visual Studio Code, Trello
 
 ---
-
 ## Featured Projects
 
 ### 5:01 PM – Individual Game Development Project
@@ -50,7 +48,6 @@ A collaborative game development project completed at NAIT for a client.
 **Tools:** Unity, C#, GitHub, Visual Studio Code, Trello
 
 ---
-
 ## Education
 
 **Northern Alberta Institute of Technology (NAIT)**  
@@ -59,7 +56,6 @@ GPA: 3.63/4.0
 Dean's Honour Roll – 3 semesters
 
 ---
-
 ## Contact
 
 - **Location:** Edmonton, Alberta, Canada
